@@ -1,5 +1,14 @@
 [
   {
+    "id": "skytrak-st-max",
+    "name": "SKYTRAK ST MAX Launch Monitor",
+    "category": "Launch Monitors",
+    "description": "A beside-the-ball launch monitor combining photometric cameras and dual Doppler radar for indoor ball and club data. Check swing clearance, compatible devices and software plans.",
+    "image": "/images/gear/skytrak-st-max.webp",
+    "imageAlt": "SKYTRAK ST MAX charcoal launch monitor on turf — illustrated product showcase",
+    "url": "https://www.amazon.com/dp/B0FXNBJFG3?tag=breakingninet-20"
+  },
+  {
     "id": "vice-drive-golf-balls",
     "name": "Vice Drive Golf Balls",
     "category": "Golf Balls",
