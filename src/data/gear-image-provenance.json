@@ -360,6 +360,14 @@
       "image": "/images/gear/the-golfer-s-excuse-handbook-kurt-taylor-showcase.webp",
       "referenceSource": "https://www.amazon.com/dp/B0BMJR3ZV8",
       "method": "Original generated editorial showcase based on a product reference and the Break 90 Golf PuttOUT and REDTIGER art direction."
+    },
+    {
+      "productId": "skytrak-st-max",
+      "image": "/images/gear/skytrak-st-max.webp",
+      "referenceSource": "https://www.skytrakgolf.com/products/stmax",
+      "visualReference": "https://www.skytrakgolf.com/cdn/shop/files/MAX-Product-Image-2.jpg",
+      "checked": "2026-12-01",
+      "method": "Original generated editorial illustration matching existing gear showcases; existing card artwork reused in Christmas guide."
     }
   ]
 }
