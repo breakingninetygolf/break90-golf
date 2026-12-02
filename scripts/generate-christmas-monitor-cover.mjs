@@ -1,7 +1,7 @@
 import sharp from 'sharp';
 import fs from 'node:fs';
 const out='public/images/articles/best-launch-monitors-christmas-gift-husband';
-const ids=['skytrak-st-max','mevo-gen2','rapsodo-mlm2pro','garmin-r10','swing-caddie-sc4-pro-launch-monitor','blue-tees-rainmaker'];
+const ids=['skytrak-st-max','mevo-gen2','rapsodo-mlm2pro','swing-caddie-sc4-pro-launch-monitor','blue-tees-rainmaker','garmin-r10'];
 const products=JSON.parse(fs.readFileSync('src/data/products.json'));
 const layers=[];
 for(let i=0;i<ids.length;i++){

@@ -82,7 +82,10 @@
     {
       "productId": "mevo-gen2",
       "image": "/images/gear/mevo-gen2.webp",
-      "referenceSource": "https://flightscope.com/products/mevo-gen2"
+      "referenceSource": "https://flightscope.com/products/mevo-gen2",
+      "visualReference": "User-supplied front-view product reference, image.webp",
+      "method": "Existing showcase edited to show front face using user reference; white panel, red FlightScope logo and upper sensor window.",
+      "checked": "2026-12-01"
     },
     {
       "productId": "four-foundations",
