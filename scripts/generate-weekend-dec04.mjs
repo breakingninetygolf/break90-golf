@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import sharp from 'sharp';
+const slug='weekend-golf-roundup-2026-12-04';
+const root='public/images/articles/'+slug;
+const photo=await sharp('public/images/news/cameron-smith-falconer-2017.jpg').resize(1200,630,{fit:'cover',position:'centre'}).toBuffer();
+const overlay=Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><linearGradient id="shade"><stop stop-color="#092b1c" stop-opacity=".97"/><stop offset=".43" stop-color="#092b1c" stop-opacity=".92"/><stop offset=".8" stop-color="#092b1c" stop-opacity=".05"/></linearGradient></defs><rect width="1200" height="630" fill="url(#shade)"/><g font-family="DejaVu Sans" font-weight="bold"><text x="50" y="68" font-size="20" fill="#c7ff35" letter-spacing="2">BREAK 90 / WEEKEND WATCH</text><g fill="white" font-family="DejaVu Sans Condensed" font-size="62"><text x="45" y="220">FOUR RACES.</text><text x="45" y="310">ONE WEEKEND.</text></g><rect x="50" y="348" width="120" height="6" fill="#c7ff35"/><text x="50" y="410" font-size="24" fill="white">THE DECEMBER WATCHLIST.</text><text x="50" y="550" font-size="25" fill="#c7ff35">DECEMBER 4–6, 2026</text></g></svg>`);
+const b=await sharp(photo).composite([{input:overlay}]).png().toBuffer();
+await sharp(b).png({palette:true,colours:128}).toFile(root+'.png');
+await sharp(b).webp({quality:88}).toFile(root+'.webp');
+await sharp(b).resize(600).webp({quality:85}).toFile(root+'-600.webp');

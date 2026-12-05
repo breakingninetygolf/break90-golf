@@ -84,5 +84,21 @@
       "changes": "Resized, cropped, dark forest-green gradient and white/lime typography added; subject preserved.",
       "publishedSrc": "/images/articles/weekend-golf-roundup-2026-11-27.png"
     }
+  },
+  "weekend-golf-roundup-2026-12-04": {
+    "checked": "2026-12-04",
+    "titleGraphic": {
+      "generator": "scripts/generate-weekend-dec04.mjs",
+      "photo": "/images/news/cameron-smith-falconer-2017.jpg",
+      "sourceTitle": "2017 Australian Open - Cameron Smith (42152296975).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Australian_Open_-_Cameron_Smith_(42152296975).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/2017_Australian_Open_-_Cameron_Smith_%2842152296975%29.jpg",
+      "author": "Justin Falconer",
+      "captureDate": "2017-11-23",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized, cropped, dark forest-green gradient and white/lime typography added; subject preserved.",
+      "publishedSrc": "/images/articles/weekend-golf-roundup-2026-12-04.png"
+    }
   }
 }
