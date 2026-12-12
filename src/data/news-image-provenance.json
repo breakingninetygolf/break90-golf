@@ -100,5 +100,21 @@
       "changes": "Resized, cropped, dark forest-green gradient and white/lime typography added; subject preserved.",
       "publishedSrc": "/images/articles/weekend-golf-roundup-2026-12-04.png"
     }
+  },
+  "weekend-golf-roundup-2026-12-11": {
+    "checked": "2026-12-11",
+    "titleGraphic": {
+      "generator": "scripts/generate-weekend-dec11.mjs",
+      "photo": "/images/news/gaby-lopez-cocu15-2021.jpg",
+      "sourceTitle": "Gaby Lopez.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gaby_Lopez.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Gaby_Lopez.jpg",
+      "author": "Miguel Angel Aguilar Mancera / Cocu15",
+      "captureDate": "2021-12-06",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Cropped, resized, placed beside forest-green field with gradient and white/lime typography. All cover versions retain CC BY-SA 4.0.",
+      "publishedSrc": "/images/articles/weekend-golf-roundup-2026-12-11.png"
+    }
   }
 }

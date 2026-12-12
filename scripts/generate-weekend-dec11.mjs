@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import sharp from 'sharp';
+const slug='weekend-golf-roundup-2026-12-11';
+const root='public/images/articles/'+slug;
+const photo=await sharp('public/images/news/gaby-lopez-cocu15-2021.jpg').resize(560,630,{fit:'cover',position:'north'}).extend({left:640,right:0,top:0,bottom:0,background:'#092b1c'}).toBuffer();
+const overlay=Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><linearGradient id="shade"><stop stop-color="#092b1c" stop-opacity=".97"/><stop offset=".43" stop-color="#092b1c" stop-opacity=".92"/><stop offset=".8" stop-color="#092b1c" stop-opacity=".05"/></linearGradient></defs><rect width="1200" height="630" fill="url(#shade)"/><g font-family="DejaVu Sans" font-weight="bold"><text x="50" y="68" font-size="20" fill="#c7ff35" letter-spacing="2">BREAK 90 / WEEKEND WATCH</text><g fill="white" font-family="DejaVu Sans Condensed" font-size="62"><text x="45" y="220">PARTNERS.</text><text x="45" y="310">PRESSURE.</text></g><rect x="50" y="348" width="120" height="6" fill="#c7ff35"/><text x="50" y="410" font-size="24" fill="white">NAPLES + MAURITIUS + Q-SCHOOL</text><text x="50" y="550" font-size="25" fill="#c7ff35">DECEMBER 11–13, 2026</text></g></svg>`);
+const b=await sharp(photo).composite([{input:overlay}]).png().toBuffer();
+await sharp(b).png().toFile(root+'.png');
+await sharp(b).webp({quality:88}).toFile(root+'.webp');
+await sharp(b).resize(600).webp({quality:85}).toFile(root+'-600.webp');
