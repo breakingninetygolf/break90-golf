@@ -116,5 +116,21 @@
       "changes": "Cropped, resized, placed beside forest-green field with gradient and white/lime typography. All cover versions retain CC BY-SA 4.0.",
       "publishedSrc": "/images/articles/weekend-golf-roundup-2026-12-11.png"
     }
+  },
+  "weekend-golf-roundup-2026-12-18": {
+    "checked": "2026-12-18",
+    "titleGraphic": {
+      "generator": "scripts/generate-weekend-dec18.mjs",
+      "photo": "/images/news/nelly-korda-allison-2019.jpg",
+      "sourceTitle": "Nelly Korda.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelly_Korda.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Nelly_Korda.jpg",
+      "author": "Keith Allison",
+      "captureDate": "2019-05-22",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Cropped and resized with forest-green shading and white/lime typography. All cover versions retain CC BY-SA 2.0.",
+      "publishedSrc": "/images/articles/weekend-golf-roundup-2026-12-18.png"
+    }
   }
 }
